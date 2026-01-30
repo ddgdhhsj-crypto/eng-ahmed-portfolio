@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: #0f172a;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Header */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(2,6,23,0.9);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  z-index: 1000;
+}
+
+header h1 {
+  color: #38bdf8;
+}
+
+nav a {
+  color: #38bdf8;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  transform: scale(1.15);
+  color: white;
+}
+
+/* Sections */
+.section {
+  min-height: 100vh;
+  padding-top: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: 0.8s ease;
+}
+
+.section.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.section h2 {
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+.section p {
+  max-width: 700px;
+  line-height: 1.8;
+}
+
+.section span {
+  margin-top: 10px;
+  color: #94a3b8;
+}
+
+/* Portfolio */
+ul {
+  list-style: none;
+}
+
+ul li {
+  margin: 10px 0;
+}
+
+/* Social */
+.social i {
+  font-size: 45px;
+  margin: 20px;
+  color: #38bdf8;
+  transition: 0.3s;
+}
+
+.social i:hover {
+  transform: scale(1.3) rotate(10deg);
+  color: white;
+}
+
+/* Footer */
+footer {
+  padding: 20px;
+  text-align: center;
+  background: rgba(2,6,23,0.9);
+}
+
+/* Canvas */
+#bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+}
